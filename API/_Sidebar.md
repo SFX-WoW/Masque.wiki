@@ -23,7 +23,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; • [GetSkins](GetSkins "Masque / GetSkins()") \
 &nbsp;&nbsp;&nbsp;&nbsp; • [GetSpellAlert](GetSpellAlert "Masque / GetSpellAlert()") \
 &nbsp;&nbsp;&nbsp;&nbsp; • [Group](Group "Masque / Group()") \
-&nbsp;&nbsp;&nbsp;&nbsp; • [Register](Register "Masque / Register()") \
+&nbsp;&nbsp;&nbsp;&nbsp; • ~~[Register](Register "Masque / Register()")~~ \
 &nbsp;&nbsp;&nbsp;&nbsp; • [SetEmpty](SetEmpty "Masque / SetEmpty()") \
 &nbsp;&nbsp;&nbsp;&nbsp; • [UpdateCharge](UpdateCharge "Masque / UpdateCharge()") \
 &nbsp;&nbsp;&nbsp;&nbsp; • [UpdateSpellAlert](UpdateSpellAlert "Masque / UpdateSpellAlert()") \
