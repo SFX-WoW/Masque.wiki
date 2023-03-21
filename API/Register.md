@@ -8,9 +8,9 @@
 
 </p></details>
 
-> _**WARNING:** This method has been deprecated and will be removed in a future update._
-
 ## [Overview][Top]
+
+> _**WARNING:** This method has been deprecated and will be removed in a future update._
 
 The `Register` method of [Masque's API] registers a callback at the add-on level. This callback is fired whenever a skin or state has changed within its group or groups.
 
