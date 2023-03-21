@@ -58,7 +58,7 @@ These skins are compatible with the current version of Masque. Note that some sk
 | [Newsom]      | [Leo Bolin], [Maul]  | 10.0.0  | 10/26/22 | ●      |             |               |
 | [Onyx]        | [StormFX]            | 10.0.2  | 11/16/22 | ●      | ●           | ●             |
 | [Quil]        | [Quil-X]             | 1.4.1   | 10/13/21 | ●      | ●           | ●             |
-| [Raeli]       | [Raeli][Raeli-X]     | 27.0.0  | 11/7/21  | ●      | ●           | ●             |
+| [Raeli]       | [Raeli][Raeli-X]     | 27.1.0  | 12/25/22 | ●      | ●           | ●             |
 | [Retina]      | [jmxd]               | 1.0.4   | 11/17/20 | ●      |             |               |
 | [Serenity]    | [StormFX]            | 10.0.3  | 11/16/22 | ●      | ●           | ●             |
 | [Shadowlands] | [Hodagg]             | 1.2.0   | 11/23/20 | ●      |             |               |
