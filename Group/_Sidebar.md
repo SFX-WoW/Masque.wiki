@@ -13,6 +13,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; • [GetColor()](GetColor "Group / GetColor()") \
 &nbsp;&nbsp;&nbsp;&nbsp; • [GetLayer()](GetLayer "Group / GetLayer()") \
 &nbsp;&nbsp;&nbsp;&nbsp; • [GetOptions()](GetOptions "Group / GetOptions()") \
+&nbsp;&nbsp;&nbsp;&nbsp; • [RegisterCallback()](RegisterCallback "Group / RegisterCallback()") \
 &nbsp;&nbsp;&nbsp;&nbsp; • [RemoveButton()](RemoveButton "Group / RemoveButton()") \
 &nbsp;&nbsp;&nbsp;&nbsp; • [ReSkin()](ReSkin "Group / ReSkin()") \
 &nbsp;&nbsp;&nbsp;&nbsp; • [SetCallback()](SetCallback "Group / SetCallback()") \
