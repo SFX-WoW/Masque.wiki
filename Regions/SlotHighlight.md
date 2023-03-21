@@ -82,8 +82,6 @@ The following is a list of region definitions for each applicable button type if
 
 [Top]: #Top (Top of the Page)
 
-[Mask]: Mask (Regions / Mask)
-
 [Modern]: ../blob/main/Skins/Blizzard_Modern.lua (Blizzard Modern Skin)
 
 [Atlas_Retail]: https://github.com/Ketho/BlizzardInterfaceResources/blob/mainline/Resources/AtlasInfo.lua (Retail Atlas Info)
