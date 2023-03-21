@@ -77,7 +77,7 @@ func = function([self,] {Group}, "Option", Value) end
 
 | Parameter | Type | Description |
 | :----- | :--: | :---------- |
-| `Group` | _table_ | The group object that fired the callback. |
+| `{Group}` | _table_ | The group object that fired the callback. |
 | `"Option"` | _string_ | The name of the setting that was changed. |
 | `Value` | _boolean_ | The value that `Option` was changed to. |
 
