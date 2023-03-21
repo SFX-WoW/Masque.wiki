@@ -8,9 +8,9 @@
 
 </p></details>
 
-> _**WARNING:** This method has been deprecated and will be removed in a future update._
-
 ## [Overview][Top]
+
+> _**WARNING:** This method has been deprecated and will be removed in a future update._
 
 The `SetCallback` method of the [Group API] registers a callback at the group level.
 
