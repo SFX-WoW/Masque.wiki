@@ -16,7 +16,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; • [RegisterCallback()](RegisterCallback "Group / RegisterCallback()") \
 &nbsp;&nbsp;&nbsp;&nbsp; • [RemoveButton()](RemoveButton "Group / RemoveButton()") \
 &nbsp;&nbsp;&nbsp;&nbsp; • [ReSkin()](ReSkin "Group / ReSkin()") \
-&nbsp;&nbsp;&nbsp;&nbsp; • [SetCallback()](SetCallback "Group / SetCallback()") \
+&nbsp;&nbsp;&nbsp;&nbsp; • ~~[SetCallback()](SetCallback "Group / SetCallback()")~~ \
 &nbsp;&nbsp;&nbsp;&nbsp; • [SetName()](SetName "Group / SetName()") \
 &nbsp; ⚬ [Regions](Regions "Region Reference")
 
