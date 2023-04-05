@@ -14,7 +14,7 @@
 
 [Links]: #
 
-[Discord]: https://discord.gg/DDVqkd6 (Join the Discord)
+[Discord]: https://discord.gg/7MTWRgDzz8 (Join the Discord)
 [Twitter]: https://twitter.com/_stormfx (Follow on Twitter)
 
 [GitHub]: https://github.com/sponsors/StormFX (Sponsor on GitHub)

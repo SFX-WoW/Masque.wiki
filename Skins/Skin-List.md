@@ -15,7 +15,7 @@ The following is an in-progress list of skins that are available for Masque. Kee
 
 ### Updates
 
-If you know of a skin that is not listed here or you're an author who wants to list, remove or update their skin(s), submit a request on [Discord](https://discord.gg/DDVqkd6) or use the [issue tracker](https://github.com/SFX-WoW/Masque/issues)'s Wiki template to request an update.
+If you know of a skin that is not listed here or you're an author who wants to list, remove or update their skin(s), submit a request on [Discord](https://discord.gg/7MTWRgDzz8) or use the [issue tracker](https://github.com/SFX-WoW/Masque/issues)'s Wiki template to request an update.
 
 ## [Compatible Skins][Top]
 
@@ -33,36 +33,37 @@ These skins are compatible with the current version of Masque. Note that some sk
 
 | Skin Name     |  Author(s)           | Version | Date     | Retail | Classic Era | Wrath Classic |
 | :------------ | :------------------- | :-----: | :------: | :----: | :---------: | :-----------: |
-| [Apathy]      | [StormFX]            | 10.0.2  | 11/16/22 | ●      | ●           | ●             |
+| [Apathy]      | [StormFX]            | 10.0.7  | 3/21/23  | ●      | ●           | ●             |
 | [Azerite]     | [GoldPaw][GoldPaw-X] | 1.0.6   | 10/8/19  | ●      | ●           |               |
 | [Brownstone]  | [D87]                | 8.3.1   | 5/21/20  | ●      |             |               |
 | [Cainyx]      | [WoWLoreConfusedMe]  | 9.0.2   | 11/19/20 | ●      |             |               |
-| [Caith]       | [StormFX]            | 10.0.3  | 11/16/22 | ●      | ●           | ●             |
-| [Cirque]      | [StormFX]            | 10.0.2  | 11/16/22 | ●      | ●           | ●             |
-| [CleanUI]     | [Seharad]            | 9.1.1   | 11/9/21  | ●      |             |               |
+| [Caith]       | [StormFX]            | 10.0.3  | 3/21/23  | ●      | ●           | ●             |
+| [Cirque]      | [StormFX]            | 10.0.7  | 3/21/23  | ●      | ●           | ●             |
+| [CleanUI]     | [Seharad]            | 10.0.2  | 3/26/23  | ●      |             |               |
 | [Diabolic]    | [GoldPaw][GoldPaw-X] | 1.0.7   | 10/8/19  | ●      | ●           |               |
-| [Dominos]     | [StormFX]            | 10.0.2  | 11/16/22 | ●      | ●           | ●             |
-| [ElvUI]       | [Lorade]             | 1.2.0   | 11/20/22 | ●      | ●           | ●             |
-| [Entropy]     | [StormFX]            | 10.0.2  | 11/16/22 | ●      | ●           | ●             |
+| [Dominos]     | [StormFX]            | 10.0.7  | 3/21/23  | ●      | ●           | ●             |
+| [ElvUI]       | [Lorade]             | 1.4.0   | 3/22/23  | ●      | ●           | ●             |
+| [Entropy]     | [StormFX]            | 10.0.7  | 3/21/23  | ●      | ●           | ●             |
 | [FlatSquares] | [CCFreak]            | 1.0.9   | 5/15/22  | ●      |             |               |
-| [Fusion]      | [StormFX]            | 10.0.2  | 11/16/22 | ●      | ●           | ●             |
-| [Gears]       | [StormFX]            | 10.0.2  | 11/16/22 | ●      | ●           | ●             |
+| [Fusion]      | [StormFX]            | 10.0.7  | 3/21/23  | ●      | ●           | ●             |
+| [Gears]       | [StormFX]            | 10.0.7  | 3/21/23  | ●      | ●           | ●             |
 | [Gm_Sr]       | [GMarco]             | 9.0.0   | 10/17/20 | ●      |             |               |
 | [Goldpaw]     | [Goldpaw][GoldPaw-X] | 1.0.8   | 10/8/19  | ●      | ●           |               |
-| [Hex]         | [AmtOft]             | 0.18    | 11/7/22  | ●      |             |               |
+| [Hex]         | [AmtOft]             | 0.20    | 3/22/23  | ●      |             |               |
 | [KlixUI]      | [Klix]               | 1.02    | 12/28/18 | ●      |             |               |
-| [LiteStep]    | [StormFX]            | 10.0.2  | 11/16/22 | ●      | ●           | ●             |
+| [LiteStep]    | [StormFX]            | 10.0.7  | 3/21/23  | ●      | ●           | ●             |
 | [Lybrial]     | [Lybrial][Lybrial-X] | 1.1.0   | 2/14/19  | ●      |             |               |
 | [Muq]         | [Constantine32]      | 9.2.7   | 10/13/22 | ●      | ●           | ●             |
-| [Neuron]      | [Britt Yazel]        | 1.0.18  | 9/5/22   | ●      | ●           | ●             |
-| [Newsom]      | [Leo Bolin], [Maul]  | 10.0.0  | 10/26/22 | ●      |             |               |
-| [Onyx]        | [StormFX]            | 10.0.2  | 11/16/22 | ●      | ●           | ●             |
+| [Neuron]      | [Britt Yazel]        | 1.0.20  | 3/21/23  | ●      | ●           | ●             |
+| [Newsom]      | [Leo Bolin], [Maul]  | 10.0.7  | 3/24/23  | ●      |             |               |
+| [Onyx]        | [StormFX]            | 10.0.7  | 3/21/23  | ●      | ●           | ●             |
 | [Quil]        | [Quil-X]             | 1.4.1   | 10/13/21 | ●      | ●           | ●             |
-| [Raeli]       | [Raeli][Raeli-X]     | 27.1.0  | 12/25/22 | ●      | ●           | ●             |
+| [Raeli]       | [Raeli][Raeli-X]     | 27.1.1  | 1/27/23  | ●      | ●           | ●             |
 | [Retina]      | [jmxd]               | 1.0.4   | 11/17/20 | ●      |             |               |
-| [Serenity]    | [StormFX]            | 10.0.3  | 11/16/22 | ●      | ●           | ●             |
+| [Serenity]    | [StormFX]            | 10.0.7  | 3/21/23  | ●      | ●           | ●             |
 | [Shadowlands] | [Hodagg]             | 1.2.0   | 11/23/20 | ●      |             |               |
 | [Sonata]      | [Sonaza]             | 1.0.3   | 7/17/19  | ●      |             |               |
+| [Squarish]    | [StormFX]            | 10.0.7  | 3/21/23  | ●      | ●           | ●             |
 | [Squat]       | [DLecina]            | 1.9.0   | 10/24/20 | ●      | ●           |               |
 | [Umbra]       | [Hiraz], [Darsain]   | 9.1.0   | 7/5/21   | ●      | ●           |               |
 
@@ -100,7 +101,7 @@ These skins are compatible with Masque but are missing features required by the 
 | [Elegance]                  | [Kallieen]                        | 6.2.0   | 8/7/15   | ●      |             |               |
 | [ElvUIesque]                | [Lxxxv85]                         | 1.0.0   | 9/26/17  | ●      |             |               |
 | [Entropy Zoomed]            | [Aalwein]                         | 2.0.0   | 9/8/12   | ●      |             |               |
-| [Epix]                      | [Epix][Epix-X]                    | 3.5.1   | 11/16/22 | ●      | ●           | ●             |
+| [Epix]                      | [Epix][Epix-X]                    | 3.5.2   | 3/21/23  | ●      | ●           | ●             |
 | [Grunge]                    | [FireBunny]                       | 1.0.0   | 5/14/15  | ●      |             |               |
 | [HeyBarbUI]                 | [HeyBarbaruiva]                   | 1.1.0   | 12/21/16 | ●      |             |               |
 | [Imoen]                     | [ImoenDK]                         | 1.0.1   | 1/15/15  | ●      |             |               |
@@ -112,7 +113,7 @@ These skins are compatible with Masque but are missing features required by the 
 | [Lily]                      | [Lily.Petal], [WoWLoreConfusedMe] | 7.6.0   | 4/15/18  | ●      |             |               |
 | [Nefs 2]                    | [Tony Leila], [Dokee]             | 2.2.0   | 10/30/16 | ●      |             |               |
 | [Nyth Interface]            | [Nythoria]                        | 1.10    | 5/15/16  | ●      |             |               |
-| [OyanaUI]                   | [Oyana]                           | 1.0.7   | 11/16/22 | ●      |             |               |
+| [OyanaUI]                   | [Oyana]                           | 10.0.1  | 12/22/22 | ●      |             |               |
 | [Parabole]                  | [Moonwitch]                       | 6.0.0.1 | 10/26/14 | ●      |             |               |
 | [Pointy]                    | [DLecina]                         | 1.0.2   | 10/22/22 | ●      | ●           | ●             |
 | [rClassButtons]             | [Jeffy162]                        | 1.1.0   | 7/2/15   | ●      |             |               |
@@ -186,6 +187,7 @@ These skins are abandoned, outdated and/or do not support Masque's API.
 [LiteStep]: https://github.com/SFX-WoW/Masque_LiteStep (LiteStep @ GitHub)
 [Onyx]: https://github.com/SFX-WoW/Masque_Onyx (Onyx @ GitHub)
 [Serenity]: https://github.com/SFX-WoW/Masque_Serenity (Serenity @ GitHub)
+[Squarish]: https://github.com/SFX-WoW/Masque_Squarish (Squarish @ GitHub)
 
 [//]: # (Skins)
 
