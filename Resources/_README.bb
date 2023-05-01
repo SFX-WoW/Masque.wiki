@@ -1,4 +1,4 @@
-[url="https://github.com/SFX-WoW/Masque/wiki/API_VERSION"][img]https://img.shields.io/endpoint?url=https://wow.stormfx.com/img/svg/masque-api.json[/img][/url] [url="https://discord.gg/7MTWRgDzz8"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/discord.json[/img][/url] [url="https://twitter.com/stormfxi"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/twitter.json[/img][/url] [url="https://github.com/sponsors/StormFX"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/github-sponsor.json[/img][/url] [url="https://www.paypal.me/stormfxi"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/paypal.json[/img][/url]
+[url="https://github.com/SFX-WoW/Masque/wiki/API_VERSION"][img]https://img.shields.io/endpoint?url=https://wow.stormfx.com/img/svg/masque-api.json[/img][/url] [url="https://discord.gg/7MTWRgDzz8"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/discord.json[/img][/url] [url="https://twitter.com/stormfxi"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/twitter.json[/img][/url] [url="https://github.com/sponsors/StormFX"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/github-sponsor.json[/img][/url] [url="https://www.paypal.me/stormfxi"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/paypal.json[/img][/url] [url="https://ko-fi.com/StormFX"][img]https://img.shields.io/endpoint?url=https://www.stormfx.com/img/svg/kofi.json[/img][/url]
 
 [size="4"][color="Orange"]About[/color][/size]
 
@@ -53,7 +53,7 @@ For bug reports and suggestions, use the [url="https://github.com/SFX-WoW/Masque
 
 [size="4"][color="Orange"]Localization[/color]
 [/size]
-To help translate this add-on, use the [url="https://www.curseforge.com/wow/addons/masque/localization"]localization system[/url] on CurseForge. Alternatively, you can use the [url="https://github.com/SFX-WoW/Masque/issues"]issue tracker[/url].
+To help translate this add-on, use the [url="https://www.curseforge.com/wow/addons/masque/localization"]localization system[/url]. Alternatively, you can use the [url="https://github.com/SFX-WoW/Masque/issues"]issue tracker[/url].
 
 [size="4"][color="Orange"]Links[/color][/size]
 
@@ -67,5 +67,4 @@ To help translate this add-on, use the [url="https://www.curseforge.com/wow/addo
 [*] [url="https://github.com/SFX-WoW/Masque"]GitHub[/url]
 [*] [url="https://www.curseforge.com/wow/addons/masque"]CurseForge[/url]
 [*] [url="https://addons.wago.io/addons/masque"]Wago.io[/url]
-[*] [url="https://www.wowinterface.com/downloads/info12097"]WoW Interface[/url]
 [/list]
