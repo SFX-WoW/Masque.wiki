@@ -2,6 +2,11 @@
 <details>
 <summary><strong>Contents</strong></summary><p>
 
+- [10.1.0](#1010)
+- [10.0.7](#1007)
+- [10.0.6](#1006)
+- [10.0.5](#1005)
+- [10.0.4](#1004)
 - [10.0.3](#1003)
 - [10.0.2](#1002)
 - [10.0.1](#1001)
@@ -62,6 +67,140 @@
 - [3.0.200](#30200)
 
 </p></details>
+
+## [10.1.0][Top]
+
+### General
+
+- Added a global function to toggle **Masque**'s options, used by the new `AddonCompartment` API. (#323)
+- Added an `IconTexture` for the **AddOns** menu. (#323)
+- Updated the `Interface` version for **Retail** to `100100`. (#322)
+- Updated the `X-Discord` ToC entry.
+
+### API
+
+- Increased the `API_VERSION` to `100100`.
+- The `Register` API and `SetCallback` Group API methods have been deprecated and no longer function. They will still print warnings when called.
+
+### Callback Update
+
+- The **Group** callback API via `RegisterCallback` has been improved so that authors can now specify which events/options their callback is fired on. (#324)
+  - More information can be found in [this issue](https://github.com/SFX-WoW/Masque/issues/324).
+  - The Wiki will be updated in the future to reflect these changes.
+  - These changes should not affect existing group callbacks registered with the `RegisterCallback`.
+
+### Localization
+
+- Added a missing phrase to some locale files.
+- Updated `koKR`. (HanaKiki) (#321)
+
+## [10.0.7][Top]
+
+### General
+
+- Updated the `Interface` version for **Retail** to `100007`. (#318)
+
+### API
+
+- Increased the `API_VERSION` to `100007`.
+- Removed some deprecated methods that haven't been functional for quite some time.
+- Reworked the callback system. (#317) (See below)
+
+### Callback Overhaul
+
+- Added a new Group API method, `RegisterCallback`, that is now the recommended way of registering a callback.
+  - Authors are encouraged to register callbacks at the group level moving forward, as this allows more refined filtering.
+  - A [wiki page](https://github.com/SFX-WoW/Masque/wiki/RegisterCallback) has been added for this method.
+- Added a one-time, per-add-on, per-profile warning for add-ons using the deprecated methods to help with the transition.
+  - Users can report these warning to the add-on author directly or by posting in the [relevant issue](https://github.com/SFX-WoW/Masque/issues/319) on Masque's project page.
+- The Group API method `SetCallback` is now deprecated and will be removed in 10.1.0.
+- The Group API method `ReSkin` no longer fires callbacks. These are now handled by the settings updater.
+- The API method `Register` is now deprecated and will be removed in 10.1.0.
+- When a callback is fired, it will now only return the group object, the `string` name of the setting that was changed and the value it was changed to.
+  - This eliminates unnecessary table access when only a single value has changed and allows authors to target specific settings.
+
+### Localization
+
+- Updated `esES`/`esMX`. (Yllelder7) (#320)
+
+### Bug Fixes
+
+- Fixed an issue preventing callbacks from being fired for some options. (#316)
+
+## [10.0.6][Top]
+
+### API
+
+- Increased the `API_VERSION` to `100006`.
+- Removed the `Checked` restriction on `Item` buttons to account for `CheckButton`s that inherit from `ItemButtonTemplate`. (#309)
+
+### Skins
+
+- Added a new skin, **Modern Enhanced**, that applies the `Action` button style to `Aura` buttons and includes its own custom `Gloss` texture. (#314)
+- Reverted the custom modifications to **Blizzard Modern** that allowed `Aura` buttons to use the `Action` button style. (#313)
+
+### Bug Fixes
+
+- Fixed a scaling issue for `AutoCastable` and `AutoCastShine` when using **Blizzard Classic** on the **Classic** client. (#312)
+- Fixed a scaling issue with `Aura` borders. (#311)
+- Fixed the `Count` position for **Blizzard Modern**. (#310)
+- Fixed the `Count`, `Duration` and `HotKey` positions for **Blizzard Classic**. (#310)
+
+### Localization
+
+- Added a new phrase for the **Modern Enhanced** skin.
+
+## [10.0.5][Top]
+
+### General
+
+- Updated the `Interface` version for **Retail** to `100005`. (#305)
+- Updated the `Interface` version for **Wrath Classic** to `30401`. (#304)
+- Updated the supporters list.
+
+### API
+
+- Added support for two new regions added to `AuraButtonTemplate` in 10.0.5 (#302):
+  - `DebuffBorder` - Replaces the `Border` region for buttons based on `DebuffButtonTemplate`, which was removed in 10.0.5.
+  - `EnchantBorder` - Replaces the `Border` region for buttons based on `TempEnchantButtonTemplate`, which was removed in 10.0.5.
+  - Masque will check for older definitions (Eg: `Border.Debuff` or `Border`) to maintain compatibility with skins missing these layers and **Classic**.
+- Further improvements to type-handling.
+- Increased the `API_VERSION` to `100005`.
+- In an effort to reduce redundancy in skins, skin layers can now reference other layers by passing the `string` name of the referenced layer instead of a definition table. Eg:
+  - If `Border` is defined as `Border = { ... }`, `DebuffBorder` can be defined as `DebuffBorder = "Border"` to tell **Masque** to use the `Border` table for `DebuffBorder`.
+  - Note that this is only useful for layers with the identical definition tables.
+  - A better example can be seen in the **Dream** skin.
+- Updated various region settings.
+
+### Skins
+
+- Updated all skins for the changed listed above.
+
+### Bug Fixes
+
+- Fixed an issue causing spell alerts to not be skinned properly.
+- Fixed an issue causing buttons moved from an enabled group to a disabled group to not be unskinned properly. (#299)
+
+### Localization
+
+- Updated `ruRU`. (Hollicsh) (#306)
+
+## [10.0.4][Top]
+
+### API
+
+- Add-on authors can now assign a `"Notes"` field to groups that will be displayed in the **Skin Settings** panel for the group, above the **Disable** option, and in the tooltip for the group. (#291)
+
+### Bug Fixes
+
+- Fixed an issue causing the `Normal` texture to be resized on skins using button states. (#292)
+- Fixed an issue causing text regions to not be skinned properly on `Aura` type buttons. (#293)
+- Fixed an issue preventing the `Icon` mask from being used on `Aura` type buttons for the _Blizzard Modern_ skin. (#294)
+
+### Localization
+
+- Updated `koKR`. (Netaras) (#295)
+- Updated `zhTW`. (RainbowUI) (#296)
 
 ## [10.0.3][Top]
 
