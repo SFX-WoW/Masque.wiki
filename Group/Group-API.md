@@ -66,9 +66,14 @@ The following table lists the methods available to the Group API along with desc
 | [`GetLayer`](GetLayer "Group / GetLayer()") | Returns the specified region assigned to a button. |
 | [`GetOptions`](GetOptions "Group / GetOptions()") | Returns an [AceConfig-3.0] options table for a group. |
 | [`RemoveButton`](RemoveButton "Group / RemoveButton()") | Removes a button from the calling group and applies a default skin. |
+| [`RegisterCallback`](RegisterCallback "Group / RegisterCallback()") | Registers a callback at the group level. |
 | [`ReSkin`](ReSkin "Group / ReSkin()") | Reapplies a group's skin to its buttons. |
-| [`SetCallback`](SetCallback "Group / SetCallback()") | Registers a callback at the group level. |
+| [`SetFrameSize`](SetFrameSize "Group / SetFrameSize()") | Sets the internal size of the button. |
 | [`SetName`](SetName "Group / SetName()") | Changes the name of the calling group and updates Masque's GUI. |
+
+### Deprecated Methods
+
+- `SetCallback`
 
 [//]: # (Links)
 

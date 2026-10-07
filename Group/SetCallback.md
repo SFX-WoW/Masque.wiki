@@ -10,7 +10,8 @@
 
 ## [Overview][Top]
 
-> _**WARNING:** This method has been deprecated and will be removed in a future update._
+> [!WARNING]
+> This method has been deprecated and is no longer available.
 
 The `SetCallback` method of the [Group API] registers a callback at the group level.
 
