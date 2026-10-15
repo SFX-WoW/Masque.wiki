@@ -31,39 +31,40 @@ These skins are compatible with the current version of Masque. Note that some sk
 
 </p></details><br />
 
-| Skin Name         |  Author(s)             | Retail | Classic Era | Wrath Classic |
-| :------------- | :------------------------ | :----: | :---------: | :-----------: |
-| [Apathy]       | [StormFX]                 | ●      | ●           | ●             |
-| [Azerite]      | [Goldpaw][GoldpawForever] | ●      |             |               |
-| [Brownstone]   | [D87]                     | ●      |             |               |
-| [Cainyx]       | [WoWLoreConfusedMe]       | ●      |             |               |
-| [Caith]        | [StormFX]                 | ●      | ●           | ●             |
-| [Cirque]       | [StormFX]                 | ●      | ●           | ●             |
-| [CleanUI]      | [Seharad]                 | ●      |             |               |
-| [Dominos]      | [StormFX]                 | ●      | ●           | ●             |
-| [ElvUI]        | [Lorade]                  | ●      | ●           | ●             |
-| [Entropy]      | [StormFX]                 | ●      | ●           | ●             |
-| [FlatSquares]  | [CCFreak]                 | ●      |             |               |
-| [Fusion]       | [StormFX]                 | ●      | ●           | ●             |
-| [Gears]        | [StormFX]                 | ●      | ●           | ●             |
-| [Gm Sr]        | [GMarco]                  | ●      |             |               |
-| [Goldpaw]      | [Goldpaw][GoldpawForever] | ●      |             |               |
-| [KlixUI]       | [Klix]                    | ●      |             |               |
-| [LiteStep]     | [StormFX]                 | ●      | ●           | ●             |
-| [Lybrial]      | [Montrazul]               | ●      |             |               |
-| [Muq]          | [Constantine32]           | ●      | ●           | ●             |
-| [Neuron]       | [Britt Yazel]             | ●      | ●           | ●             |
-| [Newsom]       | [Leo], [Maul]             | ●      |             |               |
-| [Onyx]         | [StormFX]                 | ●      | ●           | ●             |
-| [Quil]         | [Quil][Quil-X]            | ●      | ●           | ●             |
-| [Raeli]        | [Raelii]                  | ●      | ●           | ●             |
-| [Retina]       | [jmxd]                    | ●      |             |               |
-| [Serenity]     | [StormFX]                 | ●      | ●           | ●             |
-| [Shadowlands]  | [Hodagg]                  | ●      |             |               |
-| [Sonata]       | [Sonaza]                  | ●      |             |               |
-| [Squarish]     | [StormFX]                 | ●      | ●           | ●             |
-| [Squat]        | [DLecina]                 | ●      | ●           |               |
-| [Umbra]        | [Hiraz], [Darsain]        | ●      | ●           |               |
+| Skin Name         |  Author(s)             |
+| :------------- | :------------------------ |
+| [Apathy]       | [StormFX]                 |
+| [Ascension]    | [DoctorCode]              |
+| [Azerite]      | [Goldpaw][GoldpawForever] |
+| [Brownstone]   | [D87]                     |
+| [Cainyx]       | [WoWLoreConfusedMe]       |
+| [Caith]        | [StormFX]                 |
+| [Cirque]       | [StormFX]                 |
+| [CleanUI]      | [Seharad]                 |
+| [Dominos]      | [StormFX]                 |
+| [ElvUI]        | [Lorade]                  |
+| [Entropy]      | [StormFX]                 |
+| [FlatSquares]  | [CCFreak]                 |
+| [Fusion]       | [StormFX]                 |
+| [Gears]        | [StormFX]                 |
+| [Gm Sr]        | [GMarco]                  |
+| [Goldpaw]      | [Goldpaw][GoldpawForever] |
+| [KlixUI]       | [Klix]                    |
+| [LiteStep]     | [StormFX]                 |
+| [Lybrial]      | [Montrazul]               |
+| [Muq]          | [Constantine32]           |
+| [Neuron]       | [Britt Yazel]             |
+| [Newsom]       | [Leo], [Maul]             |
+| [Onyx]         | [StormFX]                 |
+| [Quil]         | [Quil][Quil-X]            |
+| [Raeli]        | [Raelii]                  |
+| [Retina]       | [jmxd]                    |
+| [Serenity]     | [StormFX]                 |
+| [Shadowlands]  | [Hodagg]                  |
+| [Sonata]       | [Sonaza]                  |
+| [Squarish]     | [StormFX]                 |
+| [Squat]        | [DLecina]                 |
+| [Umbra]        | [Hiraz], [Darsain]        |
 
 ## [Outdated Skins][Top]
 
@@ -177,6 +178,7 @@ These skins are abandoned, outdated and/or do not support Masque's API.
 [//]: # (Skins - Compatible)
 
 [Apathy]: https://github.com/SFX-WoW/Masque_Apathy (Apathy @ GitHub)
+[Ascension]: https://github.com/Aka-DoctorCode/AscensionMasque (Ascension @ GitHub)
 [Azerite]: https://www.curseforge.com/wow/addons/masque-azerite (Azerite @ CurseForge)
 [Brownstone]: https://github.com/rgd87/Masque_Brownstone (Brownstone @ GitHub)
 [Cainyx]: https://www.curseforge.com/wow/addons/masque-cainyx (Cainyx @ CurseForge)
@@ -316,6 +318,7 @@ These skins are abandoned, outdated and/or do not support Masque's API.
 [Deniro-X]: https://www.curseforge.com/members/deniro_cn (Deniro @ CurseForge)
 [DLecina]: https://github.com/dlecina (DLecina @ GitHub)
 [Djidiouf]: https://www.curseforge.com/members/djidiouf (Djidiouf @ CurseForge)
+[DoctorCode]: https://github.com/Aka-DoctorCode (DoctorCode @ GitHub)
 [Dokee]: https://www.wowinterface.com/forums/member.php?action=getinfo&userid=239990 (Dokee @ WoW Interface)
 [Eddie Mars]: https://www.wowinterface.com/forums/member.php?action=getinfo&userid=196455 (Eddie Mars @ WoW Interface)
 [Ellementz323]: https://www.curseforge.com/members/ellementz323/projects (Ellementz323 @ CurseForge)
