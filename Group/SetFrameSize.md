@@ -29,9 +29,9 @@ MSQ_Group:SetFrameSize(45, 45)
 ## [Reference][Top]
 
 ### Signature
-
+(Width, Height, Button, Mutable, SetOnly)
 ```lua
-{Group}:GetFrameSize(Width, Height [, {Button} [, SetOnly ]])
+{Group}:GetFrameSize(Width, Height [, {Button} [, Mutable [, SetOnly ]]])
 ```
 
 ### Parameters
