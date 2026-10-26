@@ -69,7 +69,7 @@ The following table lists the methods available to the Group API along with desc
 
 ### Deprecated Methods
 
-- `SetCallback`
+- `SetCallback` - Use [`RegisterCallback`](RegisterCallback "Group / RegisterCallback()").
 
 [//]: # (Links)
 
