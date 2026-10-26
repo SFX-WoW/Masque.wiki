@@ -56,20 +56,20 @@ The following table lists the methods available to the Group API along with desc
 
 | Method | Description |
 | :----- | :---------- |
-| [`AddButton`](AddButton "Group / AddButton()") | Adds a button to the calling group and applies its skin. |
-| [`Delete`](Delete "Group / Delete()") | Removes the calling group and any sub-groups or buttons. |
-| [`GetColor`](GetColor "Group / GetColor()") | Returns a set of color values assigned to a region. |
-| [`GetLayer`](GetLayer "Group / GetLayer()") | Returns the specified region assigned to a button. |
-| [`GetOptions`](GetOptions "Group / GetOptions()") | Returns an [AceConfig-3.0] options table for a group. |
-| [`RemoveButton`](RemoveButton "Group / RemoveButton()") | Removes a button from the calling group and applies a default skin. |
-| [`RegisterCallback`](RegisterCallback "Group / RegisterCallback()") | Registers a callback at the group level. |
-| [`ReSkin`](ReSkin "Group / ReSkin()") | Reapplies a group's skin to its buttons. |
-| [`SetFrameSize`](SetFrameSize "Group:SetFrameSize(...)") | Sets the internal size of the buttons. |
-| [`SetName`](SetName "Group / SetName()") | Changes the name of the calling group and updates Masque's GUI. |
+| [`AddButton`](AddButton "Group:AddButton()") | Adds a button to the calling group and applies its skin. |
+| [`Delete`](Delete "Group:Delete()") | Removes the calling group and any sub-groups or buttons. |
+| [`GetColor`](GetColor "Group:GetColor()") | Returns a set of color values assigned to a region. |
+| [`GetLayer`](GetLayer "Group:GetLayer()") | Returns the requested region for the specified button. |
+| [`GetOptions`](GetOptions "Group:GetOptions()") | Returns an [AceConfig-3.0] options table for a group. |
+| [`RemoveButton`](RemoveButton "Group:RemoveButton()") | Removes a button from the calling group and applies a default skin. |
+| [`RegisterCallback`](RegisterCallback "Group:RegisterCallback()") | Registers a callback at the group level. |
+| [`ReSkin`](ReSkin "Group:ReSkin()") | Reapplies the current skin to a group's button(s). |
+| [`SetFrameSize`](SetFrameSize "Group:SetFrameSize()") | Sets the internal size of a group's button(s). |
+| [`SetName`](SetName "Group:SetName()") | Changes the name of the calling group and updates **Masque**'s GUI. |
 
 ### Deprecated Methods
 
-- `SetCallback` - Use [`RegisterCallback`](RegisterCallback "Group / RegisterCallback()").
+- `SetCallback` - Use [`RegisterCallback`](RegisterCallback "Group:RegisterCallback()").
 
 [//]: # (Links)
 
