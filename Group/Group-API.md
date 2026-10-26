@@ -65,7 +65,7 @@ The following table lists the methods available to the Group API along with desc
 | [`RegisterCallback`](RegisterCallback "Group:RegisterCallback()") | Registers a callback at the group level. |
 | [`ReSkin`](ReSkin "Group:ReSkin()") | Reapplies the current skin to a group's button(s). |
 | [`SetFrameSize`](SetFrameSize "Group:SetFrameSize()") | Sets the internal size of a group's button(s). |
-| [`SetName`](SetName "Group:SetName()") | Changes the name of the calling group and updates **Masque**'s GUI. |
+| [`SetName`](SetName "Group:SetName()") | Changes the name of the calling group and updates Masque's GUI. |
 
 ### Deprecated Methods
 
