@@ -64,7 +64,7 @@ The following table lists the methods available to the Group API along with desc
 | [`RemoveButton`](RemoveButton "Group / RemoveButton()") | Removes a button from the calling group and applies a default skin. |
 | [`RegisterCallback`](RegisterCallback "Group / RegisterCallback()") | Registers a callback at the group level. |
 | [`ReSkin`](ReSkin "Group / ReSkin()") | Reapplies a group's skin to its buttons. |
-| [`SetFrameSize`](SetFrameSize "Group / SetFrameSize()") | Sets the internal size of the button. |
+| [`SetFrameSize`](SetFrameSize "Group:SetFrameSize(...)") | Sets the internal size of the buttons. |
 | [`SetName`](SetName "Group / SetName()") | Changes the name of the calling group and updates Masque's GUI. |
 
 ### Deprecated Methods
