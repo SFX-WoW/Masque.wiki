@@ -29,13 +29,8 @@ A button group is a collection of buttons that are part of a common frame, objec
       ...
 ```
 
-<details open>
-<summary><strong>Notes</strong></summary><p>
-
 > [!NOTE]
 > While the add-on group and its sub-groups can each have their own buttons, only the add-on group can have sub-groups. This limitation is intentional to prevent excessive nesting.
-
-</p></details>
 
 ### Getting Started
 
