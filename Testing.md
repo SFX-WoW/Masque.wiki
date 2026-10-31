@@ -9,7 +9,7 @@
 	</tr>
 </table>
 
-### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/cn.svg" align="top" height="16"> zhCN
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/cn.svg" align="bottom" height="16"> zhCN
 
 - Ananhaid
 - condywl
