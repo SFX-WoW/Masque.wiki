@@ -9,6 +9,8 @@
 	</tr>
 </table>
 
-<img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/cn.svg" height="16">
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/cn.svg" height="16"> Chinese
 
-Ananhaid, condywl, LvWind
+- Ananhaid
+- condywl
+- LvWind
