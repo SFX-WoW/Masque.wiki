@@ -24,79 +24,64 @@ This page serves to recognize those who have contributed to this project. To add
 
 ## [Translators][Top]
 
-### Chinese
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/de.svg" height="16"> deDE
 
-[![Adavak](https://github.com/Adavak.png?size=50)](https://github.com/Adavak "Adavak @ GitHub")
+- [Adurethor](https://www.curseforge.com/members/adurethor "Adurethor @ CurseForge")
+- [BrainInBlack](https://www.curseforge.com/members/braininblack "BrainInBlack @ CurseForge")
+- [Bullseiify](https://www.curseforge.com/members/bullseiify "Bullseiify @ CurseForge")
+- [Felli64](https://www.curseforge.com/members/felli64 "Felli64 @ CurseForge")
+- [InternetGalaxies](https://www.curseforge.com/members/internetgalaxies "InternetGalaxies @ CurseForge")
+- [Qhil](https://www.curseforge.com/members/qhil "Qhil @ CurseForge")
+- [Tigramas](https://www.curseforge.com/members/tigramas "Tigramas @ CurseForge")
 
-- [BNS333](https://www.curseforge.com/members/BNS333 "BNS333 @ CurseForge")
-- [Condywl](https://www.curseforge.com/members/Condywl "Condywl @ CurseForge")
-- [RainbowUI](https://www.curseforge.com/members/RainbowUI "RainbowUI @ CurseForge")
-- [Yunrong81](https://www.curseforge.com/members/Yunrong81 "Yunrong81 @ CurseForge")
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser655960 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser920619 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser4292063 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser6734497 "Unknown @ CurseForge")_
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/es.svg" height="16"> esES | <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/mx.svg" height="16"> esMX
 
-### French
+- [Kikutsune](https://www.curseforge.com/members/kikutsune "Kikutsune @ CurseForge")
+- [Phanx](https://www.curseforge.com/members/phanx "Phanx @ CurseForge")
+- [Yllelder7](https://www.curseforge.com/members/yllelder7 "Yllelder7 @ CurseForge")
 
-- [Aquacheese](https://www.curseforge.com/members/Aquacheese "Aquacheese @ CurseForge")
-- [Maglore85](https://www.curseforge.com/members/Maglore85 "Maglore85 @ CurseForge")
-- [mZHg](https://www.curseforge.com/members/mZHg "mZHg @ CurseForge")
-- [Pettigrow](https://www.curseforge.com/members/Pettigrow "Pettigrow @ CurseForge")
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser6428783 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/Forge_User_60785399 "Unknown @ CurseForge")_
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/fr.svg" height="16"> frFR
 
-### German
+- [AquaCheese](https://www.curseforge.com/members/aquacheese "AquaCheese @ CurseForge")
+- [Maglore85](https://www.curseforge.com/members/maglore85 "Maglore85 @ CurseForge")
+- [mZHg](https://www.curseforge.com/members/mzhg "mZHg @ CurseForge")
 
-[![BrainInBlack](https://github.com/BrainInBlack.png?size=50)](https://github.com/BrainInBlack "BrainInBlack @ GitHub")
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/it.svg" height="16"> itIT
 
-- [Bullseiify](https://www.curseforge.com/members/Bullseiify "Bullseiify @ CurseForge")
-- [Quil](https://www.curseforge.com/members/qhil "Quil @ CurseForge")
-- [Tigramas](https://www.curseforge.com/members/Tigramas "Tigramas @ CurseForge")
-- [Tumbleweed_DSA](https://www.curseforge.com/members/Tumbleweed_DSA "Tumbleweed_DSA @ CurseForge")
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser43590 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser67928 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/Forge_User_72445156 "Unknown @ CurseForge")_
+- [EliteSparkle](https://www.curseforge.com/members/elitesparkle "EliteSparkle @ CurseForge")
+- [Faniel](https://www.curseforge.com/members/ "Faniel @ CurseForge")
 
-### Italian
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/kr.svg" height="16"> koKR
 
-- [Faniel80](https://www.curseforge.com/members/Faniel80 "Faniel80 @ CurseForge")
-- [GMarco](https://www.curseforge.com/members/GMarco "GMarco @ CurseForge")
+- [HanaKiki](https://www.curseforge.com/members/hanakiki "HanaKiki @ CurseForge")
+- [Netaras](https://www.curseforge.com/members/netaras "Netaras @ CurseForge")
+- [Reidin](https://www.curseforge.com/members/reidin "Reidin @ CurseForge")
+- [UnrealCrom96](https://www.curseforge.com/members/unrealcrom96 "UnrealCrom96 @ CurseForge")
 
-### Korean
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/br.svg" height="16"> ptBR
 
-- [Netaras](https://www.curseforge.com/members/Netaras "Netaras @ CurseForge")
-- [Unrealcrom96](https://www.curseforge.com/members/Unrealcrom96 "Unrealcrom96 @ CurseForge")
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser3579255 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser4261191 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser79578 "Unknown @ CurseForge")_
+- [Denshi_KRS](https://www.curseforge.com/members/denshi_krs " @ CurseForge")
+- [LordBastion](https://www.curseforge.com/members/lordbastion "LordBastion @ CurseForge")
 
-### Portuguese
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/ru.svg" height="16"> ruRU
 
-- [LordBastion](https://www.curseforge.com/members/LordBastion "LordBastion @ CurseForge")
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser8963657 "Unknown @ CurseForge")_
+- [Ginpachi987](https://www.curseforge.com/members/ginpachi987 "Ginpachi987 @ CurseForge")
+- [Hollicsh](https://www.curseforge.com/members/hollicsh "Hollicsh @ CurseForge")
+- [NeuroToxin001](https://www.curseforge.com/members/neurotoxin001 "NeuroToxin001 @ CurseForge")
+- [ZamestoTV](https://www.curseforge.com/members/zamestotv "ZamestoTV @ CurseForge")
 
-### Russian
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/cn.svg" height="16"> zhCN
 
-- [Doomstep_](https://www.curseforge.com/members/Doomstep_ "Doomstep_ @ CurseForge")
-- [Ginpachi987](https://www.curseforge.com/members/Ginpachi987 "Ginpachi987 @ CurseForge")
-- [Neurotoxin001](https://www.curseforge.com/members/Neurotoxin001 "Neurotoxin001 @ CurseForge")
-- [Vitality_Spirit](https://www.curseforge.com/members/vitality_spirit "Vitality_Spirit @ CurseForge")
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser152119 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser3356853 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser4111894 "Unknown @ CurseForge")_
+- [Ananhaid](https://www.curseforge.com/members/ananhaid "Ananhaid @ CurseForge")
+- [Condywl](https://www.curseforge.com/members/condywl "Condywl @ CurseForge")
+- [LvWind](https://www.curseforge.com/members/lvwind "LvWind @ CurseForge")
 
-### Spanish
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/tw.svg" height="16"> zhTW
 
-[![Phanx](https://github.com/Phanx.png?size=50)](https://github.com/Phanx "Phanx @ GitHub")
-
-- [Kikutsune](https://www.curseforge.com/members/Kikutsune "Kikutsune @ CurseForge")
-- [Yllelder7](https://www.curseforge.com/members/Yllelder7 "Yllelder7 @ CurseForge")
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser233903 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser4453912 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/_ForgeUser2149904 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/Forge_User_78260168 "Unknown @ CurseForge")_
-- _[Unknown](https://www.curseforge.com/members/Forge_User_89252989 "Unknown @ CurseForge")_
+- [Ananhaid](https://www.curseforge.com/members/ananhaid "Ananhaid @ CurseForge")
+- [BNS333](https://www.curseforge.com/members/bns333 "BNS333 @ CurseForge")
+- [RainbowUI](https://www.curseforge.com/members/rainbowui "RainbowUI @ CurseForge")
+- [Yunrong81](https://www.curseforge.com/members/yunrong81 "Yunrong81 @ CurseForge")
 
 [//]: # (Links)
 
