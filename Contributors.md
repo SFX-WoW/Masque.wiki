@@ -5,7 +5,7 @@ https://github.com/SFX-WoW/Masque/wiki/Contributors
 - [Overview](#overview)
 - [Translators](#translators)
   - [deDE](#-dede)
-  - [esES // esMX](#-eses---esmx)
+  - [esES \/ esMX](#-eses---esmx)
   - [German](#german)
   - [Italian](#italian)
   - [Korean](#korean)
