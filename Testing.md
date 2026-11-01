@@ -20,3 +20,11 @@
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/it.svg" height="16"> itIT
 
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/kr.svg" height="16"> koKR
+
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/br.svg" height="16"> ptBR
+
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/ru.svg" height="16"> ruRU
+
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/cn.svg" height="16"> zhCN
+
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/tw.svg" height="16"> zhTW
