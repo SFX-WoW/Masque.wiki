@@ -1,16 +1,16 @@
-| | Translators |
-| :----: | :---------- |
-| <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/cn.svg" height="16"> | Ananhaid, condywl, LvWind |
 
-<table>
-	<tr>
-		<td><img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/cn.svg" height="20"></td>
-		<td>Ananhaid, condywl, LvWind</td>
-	</tr>
-</table>
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/de.svg" height="16"> deDE
 
-### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/cn.svg" height="16"> zhCN
+- Adurethor
+- BrainInBlack
+- Bullseiify
+- Felli64
+- InternetGalaxies
+- Qhil
+- Tigramas
 
-- Ananhaid
-- condywl
-- LvWind
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/es.svg" height="16"><img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/es.svg" height="16"> esES/esMX
+
+- Kikutsune
+- Phanx
+- [Yllelder7](https://www.curseforge.com/members/yllelder7 "Yllelder7 @ CurseForge")
