@@ -17,7 +17,7 @@
 
 ## [Overview][Top]
 
-This page serves to recognize those who have contributed to this project. To add, remove or update contributor information, contact me on [Discord](https://discord.gg/7MTWRgDzz8).
+This page serves to recognize those who have contributed to this project. To add, remove or update contributor information, contact me on [Discord](https://discord.gg/7MTWRgDzz8). If you'd like to help translate this project, visit the [CurseForge](https://www.curseforge.com/wow/addons/masque "Masque @ CurseForge") page.
 
 ## [Translators][Top]
 
