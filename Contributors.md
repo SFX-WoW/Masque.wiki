@@ -4,7 +4,7 @@
 
 - [Overview](#overview)
 - [Translators](#translators)
-  - [Chinese](#chinese)
+  - [deDE](##-dede)
   - [French](#french)
   - [German](#german)
   - [Italian](#italian)
