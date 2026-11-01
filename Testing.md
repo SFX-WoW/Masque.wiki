@@ -9,7 +9,7 @@
 - [Qhil](https://www.curseforge.com/members/qhil "Qhil @ CurseForge")
 - [Tigramas](https://www.curseforge.com/members/tigramas "Tigramas @ CurseForge")
 
-### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/es.svg" height="16"> esES / <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/mx.svg" height="16"> esMX
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/es.svg" height="16"> esES | <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/mx.svg" height="16"> esMX
 
 - [Kikutsune](https://www.curseforge.com/members/kikutsune "Kikutsune @ CurseForge")
 - [Phanx](https://www.curseforge.com/members/phanx "Phanx @ CurseForge")
