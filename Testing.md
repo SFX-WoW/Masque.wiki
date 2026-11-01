@@ -1,16 +1,16 @@
 
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/de.svg" height="16"> deDE
 
-- Adurethor
-- BrainInBlack
-- Bullseiify
-- Felli64
-- InternetGalaxies
-- Qhil
-- Tigramas
+- [Adurethor](https://www.curseforge.com/members/adurethor "Adurethor @ CurseForge")
+- [BrainInBlack](https://www.curseforge.com/members/braininblack "BrainInBlack @ CurseForge")
+- [Bullseiify](https://www.curseforge.com/members/bullseiify "Bullseiify @ CurseForge")
+- [Felli64](https://www.curseforge.com/members/felli64 "Felli64 @ CurseForge")
+- [InternetGalaxies](https://www.curseforge.com/members/internetgalaxies "InternetGalaxies @ CurseForge")
+- [Qhil](https://www.curseforge.com/members/qhil "Qhil @ CurseForge")
+- [Tigramas](https://www.curseforge.com/members/tigramas "Tigramas @ CurseForge")
 
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/es.svg" height="16"> esES / <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/mx.svg" height="16"> esMX
 
 - [Kikutsune](https://www.curseforge.com/members/kikutsune "Kikutsune @ CurseForge")
-- [Phanx](https://www.curseforge.com/members/phanx "Phanx@ CurseForge")
+- [Phanx](https://www.curseforge.com/members/phanx "Phanx @ CurseForge")
 - [Yllelder7](https://www.curseforge.com/members/yllelder7 "Yllelder7 @ CurseForge")
