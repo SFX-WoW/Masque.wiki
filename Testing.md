@@ -9,7 +9,7 @@
 - Qhil
 - Tigramas
 
-### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/es.svg" height="16"><img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/mx.svg" height="16"> esES/esMX
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/es.svg" height="16"> esES /<img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/mx.svg" height="16"> esMX
 
 - Kikutsune
 - Phanx
