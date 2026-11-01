@@ -17,14 +17,37 @@
 
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/fr.svg" height="16"> frFR
 
+- [AquaCheese](https://www.curseforge.com/members/aquacheese "AquaCheese @ CurseForge")
+- [Maglore85](https://www.curseforge.com/members/maglore85 "Maglore85 @ CurseForge")
+- [mZHg](https://www.curseforge.com/members/mzhg "mZHg @ CurseForge")
+
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/it.svg" height="16"> itIT
+
+- [EliteSparkle](https://www.curseforge.com/members/elitesparkle "EliteSparkle @ CurseForge")
+- [Faniel](https://www.curseforge.com/members/ "Faniel @ CurseForge")
 
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/kr.svg" height="16"> koKR
 
+- [HanaKiki](https://www.curseforge.com/members/hanakiki "HanaKiki @ CurseForge")
+- [Netaras](https://www.curseforge.com/members/netaras "Netaras @ CurseForge")
+- [Reidin](https://www.curseforge.com/members/reidin "Reidin @ CurseForge")
+- [UnrealCrom96](https://www.curseforge.com/members/unrealcrom96 "UnrealCrom96 @ CurseForge")
+
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/br.svg" height="16"> ptBR
+
+- [Denshi_KRS](https://www.curseforge.com/members/denshi_krs " @ CurseForge")
+- [LordBastion](https://www.curseforge.com/members/lordbastion "LordBastion @ CurseForge")
 
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/ru.svg" height="16"> ruRU
 
+- [Phanx](https://www.curseforge.com/members/ " @ CurseForge")
+- [Phanx](https://www.curseforge.com/members/ " @ CurseForge")
+
+
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/cn.svg" height="16"> zhCN
 
+- [Phanx](https://www.curseforge.com/members/ " @ CurseForge")
+
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/tw.svg" height="16"> zhTW
+
+- [Phanx](https://www.curseforge.com/members/ " @ CurseForge")
