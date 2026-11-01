@@ -14,3 +14,9 @@
 - [Kikutsune](https://www.curseforge.com/members/kikutsune "Kikutsune @ CurseForge")
 - [Phanx](https://www.curseforge.com/members/phanx "Phanx @ CurseForge")
 - [Yllelder7](https://www.curseforge.com/members/yllelder7 "Yllelder7 @ CurseForge")
+
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/fr.svg" height="16"> frFR
+
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/it.svg" height="16"> itIT
+
+### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/kr.svg" height="16"> koKR
