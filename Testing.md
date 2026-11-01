@@ -40,14 +40,20 @@
 
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/ru.svg" height="16"> ruRU
 
-- [Phanx](https://www.curseforge.com/members/ " @ CurseForge")
-- [Phanx](https://www.curseforge.com/members/ " @ CurseForge")
-
+- [Ginpachi987](https://www.curseforge.com/members/ginpachi987 "Ginpachi987 @ CurseForge")
+- [Hollicsh](https://www.curseforge.com/members/hollicsh "Hollicsh @ CurseForge")
+- [NeuroToxin001](https://www.curseforge.com/members/neurotoxin001 "NeuroToxin001 @ CurseForge")
+- [ZamestoTV](https://www.curseforge.com/members/zamestotv "ZamestoTV @ CurseForge")
 
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/cn.svg" height="16"> zhCN
 
-- [Phanx](https://www.curseforge.com/members/ " @ CurseForge")
+- [Ananhaid](https://www.curseforge.com/members/ananhaid "Ananhaid @ CurseForge")
+- [Condywl](https://www.curseforge.com/members/condywl "Condywl @ CurseForge")
+- [LvWind](https://www.curseforge.com/members/lvwind "LvWind @ CurseForge")
 
 ### <img src="https://github.com/lipis/flag-icons/blob/main/flags/4x3/tw.svg" height="16"> zhTW
 
-- [Phanx](https://www.curseforge.com/members/ " @ CurseForge")
+- [Ananhaid](https://www.curseforge.com/members/ananhaid "Ananhaid @ CurseForge")
+- [BNS333](https://www.curseforge.com/members/bns333 "BNS333 @ CurseForge")
+- [RainbowUI](https://www.curseforge.com/members/rainbowui "RainbowUI @ CurseForge")
+- [Yunrong81](https://www.curseforge.com/members/yunrong81 "Yunrong81 @ CurseForge")
