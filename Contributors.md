@@ -1,5 +1,5 @@
 <a name="Top"></a>
-<details open>
+<details>
 <summary><strong>Contents</strong></summary><p>
 
 - [Overview](#overview)
