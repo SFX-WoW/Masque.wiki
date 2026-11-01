@@ -1,17 +1,18 @@
 <a name="Top"></a>
-<details>
+<details open>
 <summary><strong>Contents</strong></summary><p>
 
 - [Overview](#overview)
 - [Translators](#translators)
   - [deDE](#-dede)
   - [esES / esMX](#-eses---esmx)
-  - [German](#german)
-  - [Italian](#italian)
-  - [Korean](#korean)
-  - [Portuguese](#portuguese)
-  - [Russian](#russian)
-  - [Spanish](#spanish)
+  - [frFE](#-frfr)
+  - [itIT](#-itit)
+  - [koKR](#-kokr)
+  - [ptBR](#-ptbr)
+  - [ruRU](#-ruru)
+  - [zhCN](#-zhcn)
+  - [zhTW](#-zhTW)
 
 </p></details>
 
